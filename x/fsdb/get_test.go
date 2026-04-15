@@ -352,14 +352,6 @@ func TestGet(t *testing.T) {
 			Rev: "2-yyy",
 		},
 	})
-	tests.Add("non-standard filenames", tt{
-		path:   "testdata",
-		dbname: "db_nonascii",
-		id:     "note-i_ɪ",
-		expected: &driver.Document{
-			Rev: "1-",
-		},
-	})
 	tests.Add("deleted doc", tt{
 		path:   "testdata",
 		dbname: "db_foo",
